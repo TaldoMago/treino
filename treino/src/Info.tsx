@@ -24,16 +24,17 @@ const Info = () => {
             {show ? "Ver menos" : "Ver mais"}
             </button>
 
-            {show && (  
-                <p className="flex items-center gap-2 cursor-pointer"> 
-                <Hand />
-                Clique aqui 
-          
-             
-                  
-                </p>
-                
-            )}
+           {show && (
+  <a
+    href="https://www.youtube.com/watch?v=S4TALNGsr-o"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex items-center gap-2 cursor-pointer text-blue-500 hover:underline"
+  >
+    <Hand />
+    Clique aqui
+  </a>
+)}
            
        </div>
        
